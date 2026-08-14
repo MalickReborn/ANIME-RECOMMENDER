@@ -1,0 +1,13 @@
+setup.py
+LLMOPS_ANIME_RECOMMMENDER.egg-info/PKG-INFO
+LLMOPS_ANIME_RECOMMMENDER.egg-info/SOURCES.txt
+LLMOPS_ANIME_RECOMMMENDER.egg-info/dependency_links.txt
+LLMOPS_ANIME_RECOMMMENDER.egg-info/requires.txt
+LLMOPS_ANIME_RECOMMMENDER.egg-info/top_level.txt
+app/__init__.py
+config/__init__.py
+pipeline/__init__.py
+src/__init__.py
+utils/__init__.py
+utils/custom_exceptions.py
+utils/logger.py
